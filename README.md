@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi there 👋
+
+I'm **Julia**, a frontend engineer and artist in Hamburg, Germany.
+
+I currently work as a front-end developer. In this role, I help build a headless front-end for an e-commerce platform with a focus on performance, SEO, and scalability. Previously, I earned my bachelor's degree in media computer science.
+
+Outside of work, I'm interested in architecture and interior design. I make [art](https://juliahiller.art/), play video games and enjoy UX/UI design and gamification.
+
+#### Let's connect!
+[<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://linkedin.com/in/juliahiller)
 
 <!--
 **juliahiller/juliahiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
